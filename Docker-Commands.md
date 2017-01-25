@@ -1,0 +1,1 @@
+`docker run docker/name` To run a container 
